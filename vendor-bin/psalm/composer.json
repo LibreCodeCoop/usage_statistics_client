@@ -3,6 +3,9 @@
         "vimeo/psalm": "^6.16"
     },
     "config": {
-        "sort-packages": true
+        "sort-packages": true,
+        "platform": {
+            "php": "8.2.31"
+        }
     }
 }
