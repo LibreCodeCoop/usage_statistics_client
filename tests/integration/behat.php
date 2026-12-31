@@ -16,16 +16,16 @@ use Behat\Config\Suite;
 use PhpBuiltin\Server;
 
 return (new Config())
-    ->withProfile((new Profile('default', [
-        'autoload' => [
-            '' => '%paths.base%/features/bootstrap',
-        ],
-    ]))
-        ->withSuite((new Suite('default'))
-            ->withContexts(FeatureContext::class)
-            ->withPaths('%paths.base%/features'))
-        ->withExtension(new Extension(Server::class, [
-            'workers' => 2,
-        ]))
-        ->withFormatter(new PrettyFormatter())
-        ->withFormatter((new JUnitFormatter())->withOutputPath('%paths.base%/output')));
+	->withProfile((new Profile('default', [
+		'autoload' => [
+			'' => '%paths.base%/features/bootstrap',
+		],
+	]))
+		->withSuite((new Suite('default'))
+			->withContexts(FeatureContext::class)
+			->withPaths('%paths.base%/features'))
+		->withExtension(new Extension(Server::class, [
+			'workers' => 2,
+		]))
+		->withFormatter(new PrettyFormatter())
+		->withFormatter((new JUnitFormatter())->withOutputPath('%paths.base%/output')));
