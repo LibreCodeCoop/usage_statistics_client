@@ -13,6 +13,12 @@ updates:
     directories:
       - /
       - /tests/integration
+      - /vendor-bin/coding-standard
+      - /vendor-bin/infection
+      - /vendor-bin/phpmd
+      - /vendor-bin/phpstan
+      - /vendor-bin/phpunit
+      - /vendor-bin/psalm
     patterns: ["*"]
     multi-ecosystem-group: all-dependencies
 
